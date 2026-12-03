@@ -49,6 +49,12 @@ cask_args appdir: '/Applications'
 ### }}}
 
 
+### X AI {{{
+  # AI teammates that work across your apps and tools
+  cask 'grok-bot'
+### }}}
+
+
 ### Perplexity {{{
   # Search and discovery with AI
   # mas 'Perplexity: Ask Anything', id: 6714467650
