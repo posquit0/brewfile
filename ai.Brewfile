@@ -37,6 +37,8 @@ cask_args appdir: '/Applications'
   cask 'claude'
   # Terminal-based AI coding assistant
   cask 'claude-code@latest'
+  # Anthropic's AI agent desktop app
+  cask 'claude-duet'
 ### }}}
 
 
